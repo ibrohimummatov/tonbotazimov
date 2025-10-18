@@ -1,0 +1,10 @@
+{
+  "name": "tonbank-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for TON bank demo",
+  "scripts": {
+    "start": "python main.py",
+    "build": "echo 'Build complete'"
+  },
+  "dependencies": {}
+}
